@@ -16,7 +16,7 @@ namespace CalcAppAPI.Data.Extensions.Connect.Krpan.Cranes
                         new { KrpanCranesId = 1, KrpanGrapplesId = 1 },
                         new { KrpanCranesId = 1, KrpanGrapplesId = 2 },
 
-                        //KRPAN GD 7,4K (GP 11/13/15 D GP 12/14 DF)
+                        //KRPAN GD 7,4K (GP 11 D)
                         new { KrpanCranesId = 2, KrpanGrapplesId = 7 },
                         new { KrpanCranesId = 2, KrpanGrapplesId = 3 },
                         new { KrpanCranesId = 2, KrpanGrapplesId = 4 },
@@ -86,7 +86,14 @@ namespace CalcAppAPI.Data.Extensions.Connect.Krpan.Cranes
                         new { KrpanCranesId = 12, KrpanGrapplesId = 3 },
                         new { KrpanCranesId = 12, KrpanGrapplesId = 4 },
                         new { KrpanCranesId = 12, KrpanGrapplesId = 5 },
-                        new { KrpanCranesId = 12, KrpanGrapplesId = 6 }
+                        new { KrpanCranesId = 12, KrpanGrapplesId = 6 },
+
+                        //KRPAN GD 7,4K (GP 13/15 D GP 12/14 DF)
+                        new { KrpanCranesId = 13, KrpanGrapplesId = 7 },
+                        new { KrpanCranesId = 13, KrpanGrapplesId = 3 },
+                        new { KrpanCranesId = 13, KrpanGrapplesId = 4 },
+                        new { KrpanCranesId = 13, KrpanGrapplesId = 5 },
+                        new { KrpanCranesId = 13, KrpanGrapplesId = 6 }
                     ));
         }
     }

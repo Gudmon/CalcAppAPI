@@ -10,6 +10,7 @@ namespace CalcAppAPI.Data.Extensions.Connect.Krpan.Cranes
             modelBuilder.ConnectKrpanCranesWithSlewingDrive();
             modelBuilder.ConnectKrpanCranesWithRotators();
             modelBuilder.ConnectKrpanCranesWithGrapples();
+            modelBuilder.ConnectKrpanCranesWithShockAbsorbers();
         }
     }
 }

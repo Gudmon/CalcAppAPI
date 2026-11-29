@@ -283,6 +283,30 @@ namespace CalcAppAPI.Data.Extensions.Configure.Krpan.Cranes
                     KrpanCraneSlewingDriveId = 1,
                     KrpanCraneControlLeverProtectionId = 1,
                     KrpanCraneTractorHydraulicsId = 1
+                },
+
+                new KrpanCrane
+                {
+                    Id = 13,
+                    Name = "GD 7,4 K",
+                    Description = "",
+                    Price = "23994,17",
+                    MaxReach = "7.4",
+                    MaxReachWithGrabOpen = "8.0",
+                    NetLiftingTorque = "63",
+                    BrutLiftingTorque = "80",
+                    LiftCapacityAtFourMeters = "1860",
+                    LiftCapacityAtMaxReach = "850",
+                    Weight = "1516",
+                    SlewTorque = "22",
+                    SlewingAngle = "380",
+                    SystemPressure = "230",
+                    OilQuantityInTank = "100",
+                    SlewCylinders = "4",
+                    TelescopicStages = "1",
+                    KrpanCraneSlewingDriveId = 1,
+                    KrpanCraneControlLeverProtectionId = 1,
+                    KrpanCraneTractorHydraulicsId = 1
                 }
                 );
         }

@@ -19,7 +19,7 @@ namespace CalcAppAPI.Data.Extensions.Connect.Krpan.Cranes
                         new { KrpanCranesId = 1, KrpanCraneRotatorsId = 2 },
                         new { KrpanCranesId = 1, KrpanCraneRotatorsId = 3 },
 
-                        //KRPAN GD 7,4K (GP 11/13/15 D GP 12/14 DF)
+                        //KRPAN GD 7,4K (GP 11 D)
                         new { KrpanCranesId = 2, KrpanCraneRotatorsId = 6 },
                         new { KrpanCranesId = 2, KrpanCraneRotatorsId = 7 },
                         new { KrpanCranesId = 2, KrpanCraneRotatorsId = 8 },
@@ -43,12 +43,16 @@ namespace CalcAppAPI.Data.Extensions.Connect.Krpan.Cranes
                         new { KrpanCranesId = 5, KrpanCraneRotatorsId = 7 },
                         new { KrpanCranesId = 5, KrpanCraneRotatorsId = 8 },
                         new { KrpanCranesId = 5, KrpanCraneRotatorsId = 9 },
+                        new { KrpanCranesId = 5, KrpanCraneRotatorsId = 10 },
+                        new { KrpanCranesId = 5, KrpanCraneRotatorsId = 11 },
 
                         //KRPAN GD 8,4 Z
                         new { KrpanCranesId = 6, KrpanCraneRotatorsId = 6 },
                         new { KrpanCranesId = 6, KrpanCraneRotatorsId = 7 },
                         new { KrpanCranesId = 6, KrpanCraneRotatorsId = 8 },
                         new { KrpanCranesId = 6, KrpanCraneRotatorsId = 9 },
+                        new { KrpanCranesId = 6, KrpanCraneRotatorsId = 10 },
+                        new { KrpanCranesId = 6, KrpanCraneRotatorsId = 11 },
 
                         //KRPAN GD 5,6K
                         new { KrpanCranesId = 7, KrpanCraneRotatorsId = 1 },
@@ -86,7 +90,15 @@ namespace CalcAppAPI.Data.Extensions.Connect.Krpan.Cranes
                         new { KrpanCranesId = 12, KrpanCraneRotatorsId = 2 },
                         new { KrpanCranesId = 12, KrpanCraneRotatorsId = 3 },
                         new { KrpanCranesId = 12, KrpanCraneRotatorsId = 4 },
-                        new { KrpanCranesId = 12, KrpanCraneRotatorsId = 5 }
+                        new { KrpanCranesId = 12, KrpanCraneRotatorsId = 5 },
+
+                        //KRPAN GD 7,4K (GP 13/15 D GP 12/14 DF)
+                        new { KrpanCranesId = 13, KrpanCraneRotatorsId = 6 },
+                        new { KrpanCranesId = 13, KrpanCraneRotatorsId = 7 },
+                        new { KrpanCranesId = 13, KrpanCraneRotatorsId = 8 },
+                        new { KrpanCranesId = 13, KrpanCraneRotatorsId = 9 },
+                        new { KrpanCranesId = 13, KrpanCraneRotatorsId = 10 },
+                        new { KrpanCranesId = 13, KrpanCraneRotatorsId = 11 }
                     )
                 );
         }

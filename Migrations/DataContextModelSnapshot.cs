@@ -907,6 +907,52 @@ namespace CalcAppAPI.Migrations
                         });
                 });
 
+            modelBuilder.Entity("CalcAppAPI.Models.Machine.Configurations.Krpan.Cranes.KrpanCraneShockAbsorber", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Code")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Description")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Price")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("KrpanCraneShockAbsorber");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Code = "",
+                            Description = "",
+                            Name = "Szimpla",
+                            Price = "257,50"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Code = "",
+                            Description = "",
+                            Name = "Dupla",
+                            Price = "360,83"
+                        });
+                });
+
             modelBuilder.Entity("CalcAppAPI.Models.Machine.Configurations.Krpan.Cranes.KrpanCraneSlewingDrive", b =>
                 {
                     b.Property<int>("Id")
@@ -8559,6 +8605,29 @@ namespace CalcAppAPI.Migrations
                             SystemPressure = "220",
                             TelescopicStages = "1",
                             Weight = "930"
+                        },
+                        new
+                        {
+                            Id = 13,
+                            BrutLiftingTorque = "80",
+                            Description = "",
+                            KrpanCraneControlLeverProtectionId = 1,
+                            KrpanCraneSlewingDriveId = 1,
+                            KrpanCraneTractorHydraulicsId = 1,
+                            LiftCapacityAtFourMeters = "1860",
+                            LiftCapacityAtMaxReach = "850",
+                            MaxReach = "7.4",
+                            MaxReachWithGrabOpen = "8.0",
+                            Name = "GD 7,4 K",
+                            NetLiftingTorque = "63",
+                            OilQuantityInTank = "100",
+                            Price = "23994,17",
+                            SlewCylinders = "4",
+                            SlewTorque = "22",
+                            SlewingAngle = "380",
+                            SystemPressure = "230",
+                            TelescopicStages = "1",
+                            Weight = "1516"
                         });
                 });
 
@@ -13233,11 +13302,6 @@ namespace CalcAppAPI.Migrations
                         },
                         new
                         {
-                            KrpanCraneControlsId = 1,
-                            KrpanCraneId = 2
-                        },
-                        new
-                        {
                             KrpanCraneControlsId = 12,
                             KrpanCraneId = 2
                         },
@@ -13625,6 +13689,56 @@ namespace CalcAppAPI.Migrations
                         {
                             KrpanCraneControlsId = 8,
                             KrpanCraneId = 12
+                        },
+                        new
+                        {
+                            KrpanCraneControlsId = 12,
+                            KrpanCraneId = 13
+                        },
+                        new
+                        {
+                            KrpanCraneControlsId = 13,
+                            KrpanCraneId = 13
+                        },
+                        new
+                        {
+                            KrpanCraneControlsId = 11,
+                            KrpanCraneId = 13
+                        },
+                        new
+                        {
+                            KrpanCraneControlsId = 14,
+                            KrpanCraneId = 13
+                        },
+                        new
+                        {
+                            KrpanCraneControlsId = 15,
+                            KrpanCraneId = 13
+                        },
+                        new
+                        {
+                            KrpanCraneControlsId = 16,
+                            KrpanCraneId = 13
+                        },
+                        new
+                        {
+                            KrpanCraneControlsId = 17,
+                            KrpanCraneId = 13
+                        },
+                        new
+                        {
+                            KrpanCraneControlsId = 18,
+                            KrpanCraneId = 13
+                        },
+                        new
+                        {
+                            KrpanCraneControlsId = 19,
+                            KrpanCraneId = 13
+                        },
+                        new
+                        {
+                            KrpanCraneControlsId = 20,
+                            KrpanCraneId = 13
                         });
                 });
 
@@ -13745,6 +13859,16 @@ namespace CalcAppAPI.Migrations
                         },
                         new
                         {
+                            KrpanCraneRotatorsId = 10,
+                            KrpanCranesId = 5
+                        },
+                        new
+                        {
+                            KrpanCraneRotatorsId = 11,
+                            KrpanCranesId = 5
+                        },
+                        new
+                        {
                             KrpanCraneRotatorsId = 6,
                             KrpanCranesId = 6
                         },
@@ -13765,6 +13889,16 @@ namespace CalcAppAPI.Migrations
                         },
                         new
                         {
+                            KrpanCraneRotatorsId = 10,
+                            KrpanCranesId = 6
+                        },
+                        new
+                        {
+                            KrpanCraneRotatorsId = 11,
+                            KrpanCranesId = 6
+                        },
+                        new
+                        {
                             KrpanCraneRotatorsId = 1,
                             KrpanCranesId = 7
                         },
@@ -13892,6 +14026,183 @@ namespace CalcAppAPI.Migrations
                         {
                             KrpanCraneRotatorsId = 5,
                             KrpanCranesId = 12
+                        },
+                        new
+                        {
+                            KrpanCraneRotatorsId = 6,
+                            KrpanCranesId = 13
+                        },
+                        new
+                        {
+                            KrpanCraneRotatorsId = 7,
+                            KrpanCranesId = 13
+                        },
+                        new
+                        {
+                            KrpanCraneRotatorsId = 8,
+                            KrpanCranesId = 13
+                        },
+                        new
+                        {
+                            KrpanCraneRotatorsId = 9,
+                            KrpanCranesId = 13
+                        },
+                        new
+                        {
+                            KrpanCraneRotatorsId = 10,
+                            KrpanCranesId = 13
+                        },
+                        new
+                        {
+                            KrpanCraneRotatorsId = 11,
+                            KrpanCranesId = 13
+                        });
+                });
+
+            modelBuilder.Entity("KrpanCraneKrpanCraneShockAbsorber", b =>
+                {
+                    b.Property<int>("KrpanCraneShockAbsorbersId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("KrpanCranesId")
+                        .HasColumnType("int");
+
+                    b.HasKey("KrpanCraneShockAbsorbersId", "KrpanCranesId");
+
+                    b.HasIndex("KrpanCranesId");
+
+                    b.ToTable("KrpanCraneShockAbsorbers", (string)null);
+
+                    b.HasData(
+                        new
+                        {
+                            KrpanCraneShockAbsorbersId = 1,
+                            KrpanCranesId = 1
+                        },
+                        new
+                        {
+                            KrpanCraneShockAbsorbersId = 2,
+                            KrpanCranesId = 1
+                        },
+                        new
+                        {
+                            KrpanCraneShockAbsorbersId = 1,
+                            KrpanCranesId = 2
+                        },
+                        new
+                        {
+                            KrpanCraneShockAbsorbersId = 2,
+                            KrpanCranesId = 2
+                        },
+                        new
+                        {
+                            KrpanCraneShockAbsorbersId = 1,
+                            KrpanCranesId = 3
+                        },
+                        new
+                        {
+                            KrpanCraneShockAbsorbersId = 2,
+                            KrpanCranesId = 3
+                        },
+                        new
+                        {
+                            KrpanCraneShockAbsorbersId = 1,
+                            KrpanCranesId = 4
+                        },
+                        new
+                        {
+                            KrpanCraneShockAbsorbersId = 2,
+                            KrpanCranesId = 4
+                        },
+                        new
+                        {
+                            KrpanCraneShockAbsorbersId = 1,
+                            KrpanCranesId = 5
+                        },
+                        new
+                        {
+                            KrpanCraneShockAbsorbersId = 2,
+                            KrpanCranesId = 5
+                        },
+                        new
+                        {
+                            KrpanCraneShockAbsorbersId = 1,
+                            KrpanCranesId = 6
+                        },
+                        new
+                        {
+                            KrpanCraneShockAbsorbersId = 2,
+                            KrpanCranesId = 6
+                        },
+                        new
+                        {
+                            KrpanCraneShockAbsorbersId = 1,
+                            KrpanCranesId = 7
+                        },
+                        new
+                        {
+                            KrpanCraneShockAbsorbersId = 2,
+                            KrpanCranesId = 7
+                        },
+                        new
+                        {
+                            KrpanCraneShockAbsorbersId = 1,
+                            KrpanCranesId = 8
+                        },
+                        new
+                        {
+                            KrpanCraneShockAbsorbersId = 2,
+                            KrpanCranesId = 8
+                        },
+                        new
+                        {
+                            KrpanCraneShockAbsorbersId = 1,
+                            KrpanCranesId = 9
+                        },
+                        new
+                        {
+                            KrpanCraneShockAbsorbersId = 2,
+                            KrpanCranesId = 9
+                        },
+                        new
+                        {
+                            KrpanCraneShockAbsorbersId = 1,
+                            KrpanCranesId = 10
+                        },
+                        new
+                        {
+                            KrpanCraneShockAbsorbersId = 2,
+                            KrpanCranesId = 10
+                        },
+                        new
+                        {
+                            KrpanCraneShockAbsorbersId = 1,
+                            KrpanCranesId = 11
+                        },
+                        new
+                        {
+                            KrpanCraneShockAbsorbersId = 2,
+                            KrpanCranesId = 11
+                        },
+                        new
+                        {
+                            KrpanCraneShockAbsorbersId = 1,
+                            KrpanCranesId = 12
+                        },
+                        new
+                        {
+                            KrpanCraneShockAbsorbersId = 2,
+                            KrpanCranesId = 12
+                        },
+                        new
+                        {
+                            KrpanCraneShockAbsorbersId = 1,
+                            KrpanCranesId = 13
+                        },
+                        new
+                        {
+                            KrpanCraneShockAbsorbersId = 2,
+                            KrpanCranesId = 13
                         });
                 });
 
@@ -14169,6 +14480,31 @@ namespace CalcAppAPI.Migrations
                         {
                             KrpanCranesId = 12,
                             KrpanGrapplesId = 6
+                        },
+                        new
+                        {
+                            KrpanCranesId = 13,
+                            KrpanGrapplesId = 7
+                        },
+                        new
+                        {
+                            KrpanCranesId = 13,
+                            KrpanGrapplesId = 3
+                        },
+                        new
+                        {
+                            KrpanCranesId = 13,
+                            KrpanGrapplesId = 4
+                        },
+                        new
+                        {
+                            KrpanCranesId = 13,
+                            KrpanGrapplesId = 5
+                        },
+                        new
+                        {
+                            KrpanCranesId = 13,
+                            KrpanGrapplesId = 6
                         });
                 });
 
@@ -14219,7 +14555,7 @@ namespace CalcAppAPI.Migrations
                         },
                         new
                         {
-                            KrpanCraneId = 2,
+                            KrpanCraneId = 13,
                             KrpanTrailerId = 4
                         },
                         new
@@ -14239,7 +14575,7 @@ namespace CalcAppAPI.Migrations
                         },
                         new
                         {
-                            KrpanCraneId = 2,
+                            KrpanCraneId = 13,
                             KrpanTrailerId = 5
                         },
                         new
@@ -14274,7 +14610,7 @@ namespace CalcAppAPI.Migrations
                         },
                         new
                         {
-                            KrpanCraneId = 2,
+                            KrpanCraneId = 13,
                             KrpanTrailerId = 7
                         },
                         new
@@ -14294,7 +14630,7 @@ namespace CalcAppAPI.Migrations
                         },
                         new
                         {
-                            KrpanCraneId = 2,
+                            KrpanCraneId = 13,
                             KrpanTrailerId = 8
                         },
                         new
@@ -18662,6 +18998,21 @@ namespace CalcAppAPI.Migrations
                     b.HasOne("CalcAppAPI.Models.Machine.Configurations.Krpan.Cranes.KrpanCraneRotator", null)
                         .WithMany()
                         .HasForeignKey("KrpanCraneRotatorsId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("CalcAppAPI.Models.Machine.Krpan.Cranes.KrpanCrane", null)
+                        .WithMany()
+                        .HasForeignKey("KrpanCranesId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+                });
+
+            modelBuilder.Entity("KrpanCraneKrpanCraneShockAbsorber", b =>
+                {
+                    b.HasOne("CalcAppAPI.Models.Machine.Configurations.Krpan.Cranes.KrpanCraneShockAbsorber", null)
+                        .WithMany()
+                        .HasForeignKey("KrpanCraneShockAbsorbersId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 

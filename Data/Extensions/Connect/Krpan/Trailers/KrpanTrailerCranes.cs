@@ -27,13 +27,13 @@ namespace CalcAppAPI.Data.Extensions.Connect.Krpan.Trailers
                         new { KrpanTrailerId = 3, KrpanCraneId = 11 },
 
                         //KRPAN GP 12 DF
-                        new { KrpanTrailerId = 4, KrpanCraneId = 2 },
+                        new { KrpanTrailerId = 4, KrpanCraneId = 13 },
                         new { KrpanTrailerId = 4, KrpanCraneId = 4 },
                         new { KrpanTrailerId = 4, KrpanCraneId = 5 },
                         new { KrpanTrailerId = 4, KrpanCraneId = 6 },
 
                         //KRPAN GP 14 DF
-                        new { KrpanTrailerId = 5, KrpanCraneId = 2 },
+                        new { KrpanTrailerId = 5, KrpanCraneId = 13 },
                         new { KrpanTrailerId = 5, KrpanCraneId = 4 },
                         new { KrpanTrailerId = 5, KrpanCraneId = 5 },
                         new { KrpanTrailerId = 5, KrpanCraneId = 6 },
@@ -44,13 +44,13 @@ namespace CalcAppAPI.Data.Extensions.Connect.Krpan.Trailers
                         new { KrpanTrailerId = 6, KrpanCraneId = 2 },
 
                         //KRPAN GP 13 D
-                        new { KrpanTrailerId = 7, KrpanCraneId = 2 },
+                        new { KrpanTrailerId = 7, KrpanCraneId = 13 },
                         new { KrpanTrailerId = 7, KrpanCraneId = 4 },
                         new { KrpanTrailerId = 7, KrpanCraneId = 5 },
                         new { KrpanTrailerId = 7, KrpanCraneId = 6 },
 
                         //KRPAN GP 15 D
-                        new { KrpanTrailerId = 8, KrpanCraneId = 2 },
+                        new { KrpanTrailerId = 8, KrpanCraneId = 13 },
                         new { KrpanTrailerId = 8, KrpanCraneId = 4 },
                         new { KrpanTrailerId = 8, KrpanCraneId = 5 },
                         new { KrpanTrailerId = 8, KrpanCraneId = 6 },
