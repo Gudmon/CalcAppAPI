@@ -115,6 +115,7 @@ namespace CalcAppAPI.Data
         public DbSet<KrpanCraneRotator> KrpanCraneRotator { get; set; }
         public DbSet<KrpanGrapple> KrpanGrapple { get; set; }
         public DbSet<KrpanCraneShockAbsorber> KrpanCraneShockAbsorber { get; set; }
+        public DbSet<KrpanCranePlatform> KrpanCranePlatform { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {

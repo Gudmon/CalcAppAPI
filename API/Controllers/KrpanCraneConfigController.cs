@@ -82,5 +82,25 @@ namespace CalcAppAPI.API.Controllers
 
             return Ok(grapples);
         }
+
+        [HttpGet("cranes/{id}/shockabsorbers")]
+        public async Task<ActionResult<IEnumerable<KrpanCraneShockAbsorber>>> GetKrpanShockAbsorbers(int id)
+        {
+            var shockAbsorbers = await _dbContext.KrpanCraneShockAbsorber
+                .Where(s => s.KrpanCranes.Any(c => c.Id == id))
+                .ToListAsync();
+
+            return Ok(shockAbsorbers);
+        }
+
+        [HttpGet("cranes/{id}/platforms")]
+        public async Task<ActionResult<IEnumerable<KrpanCranePlatform>>> GetKrpanPlatforms(int id)
+        {
+            var platforms = await _dbContext.KrpanCranePlatform
+                .Where(p => p.KrpanCranes.Any(c => c.Id == id))
+                .ToListAsync();
+
+            return Ok(platforms);
+        }
     }
 }

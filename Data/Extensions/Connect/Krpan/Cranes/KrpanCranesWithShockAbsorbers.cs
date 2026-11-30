@@ -6,7 +6,7 @@ namespace CalcAppAPI.Data.Extensions.Connect.Krpan.Cranes
     public static class KrpanCranesWithShockAbsorbers
     {
         public static void ConnectKrpanCranesWithShockAbsorbers(this ModelBuilder modelBuilder)
-    {
+        {
         modelBuilder.Entity<KrpanCrane>()
             .HasMany(c => c.KrpanCraneShockAbsorbers)
             .WithMany(g => g.KrpanCranes)
