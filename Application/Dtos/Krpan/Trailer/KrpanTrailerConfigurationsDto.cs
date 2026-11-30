@@ -17,7 +17,6 @@ namespace CalcAppAPI.Application.Dtos.Krpan.Trailer
         public KrpanDrawbarSteeringDto DrawbarSteering { get; set; }
         public IEnumerable<KrpanClutchDto> Clutches { get; set; }
         public IEnumerable<KrpanTrailerCouplingDeviceDto> TrailerCouplingDevices { get; set; }
-        public KrpanCardanShaftDto CardanShaft { get; set; }
         public KrpanBBoxDto BBox { get; set; }
         public KrpanBaleTransportPlatformDto BaleTransportPlatform { get; set; }
         public KrpanCargoSpaceExtensionDto CargoSpaceExtension { get; set; }

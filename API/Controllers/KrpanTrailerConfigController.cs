@@ -172,15 +172,6 @@ namespace CalcAppAPI.API.Controllers
             return Ok(couplingDevices);
         }
 
-        [HttpGet("trailers/{id}/cardanshaft")]
-        public async Task<ActionResult<KrpanCardanShaft>> GetKrpanCardanShaft(int id)
-        {
-            var krpanCardanShaft = await _dbContext.KrpanCardanShaft
-                .FirstOrDefaultAsync(b => b.KrpanTrailer.Any(t => t.Id == id));
-
-            return Ok(krpanCardanShaft);
-        }
-
         [HttpGet("trailers/{id}/bbox")]
         public async Task<ActionResult<KrpanBBox>> GetKrpanBBox(int id)
         {

@@ -46,8 +46,6 @@ namespace CalcAppAPI.Models.Machine.Krpan.Trailers
         public IEnumerable<KrpanClutch> KrpanClutch { get; set; }
         public IEnumerable<KrpanDrawbar> KrpanDrawbar { get; set; }
         public IEnumerable<KrpanTrailerCouplingDevice> KrpanTrailerCouplingDevice { get; set; }
-        public KrpanCardanShaft? KrpanCardanShaft { get; set; }
-        public int? KrpanCardanShaftId { get; set; }
         public KrpanBBox? KrpanBBox { get; set; }
         public int? KrpanBBoxId { get; set; }
         public KrpanBaleTransportPlatform? KrpanBaleTransportPlatform { get; set; }

@@ -80,7 +80,6 @@ namespace CalcAppAPI.Data.Extensions.Configure.Krpan.Cranes
                     Description = "",
                     Price = "395,01"
                 },
-                // GD 8,6 K basic
                 new KrpanCraneRotator
                 {
                     Id = 10,
@@ -97,6 +96,15 @@ namespace CalcAppAPI.Data.Extensions.Configure.Krpan.Cranes
                     Code = "",
                     Description = "",
                     Price = "1592,97"
+                },
+                // GD 8,6 K basic
+                new KrpanCraneRotator
+                {
+                    Id = 12,
+                    Name = "Indexator GV45 +",
+                    Code = "",
+                    Description = "",
+                    Price = "0"
                 }
                 );
         }

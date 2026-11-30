@@ -11,7 +11,7 @@ namespace CalcAppAPI.Data.Extensions.Configure.Krpan.Cranes
                 new KrpanCraneShockAbsorber
                 {
                     Id = 1,
-                    Name = "Szimpla",
+                    Name = "Szimpla lengéscsillapító",
                     Code = "",
                     Description = "",
                     Price = "257,50"
@@ -19,7 +19,7 @@ namespace CalcAppAPI.Data.Extensions.Configure.Krpan.Cranes
                 new KrpanCraneShockAbsorber
                 {
                     Id = 2,
-                    Name = "Dupla",
+                    Name = "Dupla lengéscsillapító",
                     Code = "",
                     Description = "",
                     Price = "360,83"

@@ -24,7 +24,6 @@ namespace CalcAppAPI.Application.Dtos.Krpan.Trailer.Options
     public class KrpanClutchDto : SimpleOptionDto { }
     public class KrpanDrawbarDto : SimpleOptionDto { }
     public class KrpanTrailerCouplingDeviceDto : SimpleOptionDto { }
-    public class KrpanCardanShaftDto : SimpleOptionDto { }
     public class KrpanBBoxDto : SimpleOptionDto { }
     public class KrpanBaleTransportPlatformDto : SimpleOptionDto { }
     public class KrpanCargoSpaceExtensionDto : SimpleOptionDto { }

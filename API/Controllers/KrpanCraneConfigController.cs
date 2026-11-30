@@ -112,5 +112,35 @@ namespace CalcAppAPI.API.Controllers
 
             return Ok(lights);
         }
+
+        [HttpGet("cranes/{id}/hydraulicoils")]
+        public async Task<ActionResult<IEnumerable<KrpanCraneHydraulicOil>>> GetKrpanHydraulicOils(int id)
+        {
+            var hydraulicOils = await _dbContext.KrpanCraneHydraulicOils
+                .Where(h => h.KrpanCranes.Any(c => c.Id == id))
+                .ToListAsync();
+
+            return Ok(hydraulicOils);
+        }
+
+        [HttpGet("cranes/{id}/cardanshafts")]
+        public async Task<ActionResult<IEnumerable<KrpanCraneCardanShaft>>> GetKrpanCardanShafts(int id)
+        {
+            var cardanShafts = await _dbContext.KrpanCraneCardanShafts
+                .Where(c => c.KrpanCranes.Any(h => h.Id == id))
+                .ToListAsync();
+
+            return Ok(cardanShafts);
+        }
+
+        [HttpGet("cranes/{id}/pumps")]
+        public async Task<ActionResult<IEnumerable<KrpanCranePump>>> GetKrpanPumps(int id)
+        {
+            var pumps = await _dbContext.KrpanCranePumps
+                .Where(p => p.KrpanCranes.Any(c => c.Id == id))
+                .ToListAsync();
+
+            return Ok(pumps);
+        }
     }
 }

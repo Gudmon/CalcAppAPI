@@ -24,7 +24,6 @@ namespace CalcAppAPI.Data.Extensions.Connect.Krpan.Trailers
             modelBuilder.ConnectKrpanTrailerWithAdjustableDrive();
             modelBuilder.ConnectKrpanTrailerWithHandBrake();
             modelBuilder.ConnectKrpanTrailersWithStanchions();
-            modelBuilder.ConnectKrpanTrailerWithCardanShaft();
             modelBuilder.ConnectKrpanTrailerWithBBox();
             modelBuilder.ConnectKrpanTrailerWithBaleTransportPlatform();
             modelBuilder.ConnectKrpanTrailerWithCargoSpaceExtension();

@@ -63,6 +63,14 @@ namespace CalcAppAPI.Data.Extensions.Configure.Krpan.Cranes
                     Code = "",
                     Description = "",
                     Price = "0"
+                },
+                new KrpanGrapple
+                {
+                    Id = 8,
+                    Name = "Körbála adapter GR-hez",
+                    Code = "",
+                    Description = "",
+                    Price = "480,83"
                 });
         }
     }

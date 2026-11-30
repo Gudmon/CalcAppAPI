@@ -24,7 +24,6 @@ namespace CalcAppAPI.Data.Extensions.Configure.Krpan
             modelBuilder.ConfigureMultipleKrpanClutches();
             modelBuilder.ConfigureMultipleKrpanDrawbars();
             modelBuilder.ConfigureMultipleKrpanTrailerCouplingDevices();
-            modelBuilder.ConfigureMultipleKrpanCardanShafts();
             modelBuilder.ConfigureMultipleKrpanBBoxes();
             modelBuilder.ConfigureMultipleKrpanBaleTransportPlatforms();
             modelBuilder.ConfigureMultipleKrpanCargoSpaceExtensions();

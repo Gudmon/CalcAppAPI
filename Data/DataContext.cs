@@ -96,7 +96,6 @@ namespace CalcAppAPI.Data
         public DbSet<KrpanClutch> KrpanClutch { get; set; }
         public DbSet<KrpanDrawbar> KrpanDrawbar { get; set; }
         public DbSet<KrpanTrailerCouplingDevice> KrpanTrailerCouplingDevice { get; set; }
-        public DbSet<KrpanCardanShaft> KrpanCardanShaft { get; set; }
         public DbSet<KrpanBBox> KrpanBBox { get; set; }
         public DbSet<KrpanBaleTransportPlatform> KrpanBaleTransportPlatform { get; set; }
         public DbSet<KrpanCargoSpaceExtension> KrpanCargoSpaceExtension { get; set; }
@@ -117,6 +116,9 @@ namespace CalcAppAPI.Data
         public DbSet<KrpanCraneShockAbsorber> KrpanCraneShockAbsorber { get; set; }
         public DbSet<KrpanCranePlatform> KrpanCranePlatform { get; set; }
         public DbSet<KrpanCraneLight> KrpanCraneLights { get; set; }
+        public DbSet<KrpanCraneHydraulicOil> KrpanCraneHydraulicOils { get; set; }
+        public DbSet<KrpanCraneCardanShaft> KrpanCraneCardanShafts { get; set; }
+        public DbSet<KrpanCranePump> KrpanCranePumps { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {

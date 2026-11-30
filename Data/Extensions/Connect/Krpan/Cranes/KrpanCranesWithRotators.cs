@@ -31,11 +31,11 @@ namespace CalcAppAPI.Data.Extensions.Connect.Krpan.Cranes
                         new { KrpanCranesId = 3, KrpanCraneRotatorsId = 3 },
 
                         //KRPAN GD 8,6 K (GP 11/13/15 D)
+                        new { KrpanCranesId = 4, KrpanCraneRotatorsId = 12 },
                         new { KrpanCranesId = 4, KrpanCraneRotatorsId = 6 },
                         new { KrpanCranesId = 4, KrpanCraneRotatorsId = 7 },
                         new { KrpanCranesId = 4, KrpanCraneRotatorsId = 8 },
                         new { KrpanCranesId = 4, KrpanCraneRotatorsId = 9 },
-                        new { KrpanCranesId = 4, KrpanCraneRotatorsId = 10 },
                         new { KrpanCranesId = 4, KrpanCraneRotatorsId = 11 },
 
                         //KRPAN GD 7,2 Z
@@ -44,7 +44,6 @@ namespace CalcAppAPI.Data.Extensions.Connect.Krpan.Cranes
                         new { KrpanCranesId = 5, KrpanCraneRotatorsId = 8 },
                         new { KrpanCranesId = 5, KrpanCraneRotatorsId = 9 },
                         new { KrpanCranesId = 5, KrpanCraneRotatorsId = 10 },
-                        new { KrpanCranesId = 5, KrpanCraneRotatorsId = 11 },
 
                         //KRPAN GD 8,4 Z
                         new { KrpanCranesId = 6, KrpanCraneRotatorsId = 6 },
@@ -52,7 +51,6 @@ namespace CalcAppAPI.Data.Extensions.Connect.Krpan.Cranes
                         new { KrpanCranesId = 6, KrpanCraneRotatorsId = 8 },
                         new { KrpanCranesId = 6, KrpanCraneRotatorsId = 9 },
                         new { KrpanCranesId = 6, KrpanCraneRotatorsId = 10 },
-                        new { KrpanCranesId = 6, KrpanCraneRotatorsId = 11 },
 
                         //KRPAN GD 5,6K
                         new { KrpanCranesId = 7, KrpanCraneRotatorsId = 1 },
@@ -97,8 +95,7 @@ namespace CalcAppAPI.Data.Extensions.Connect.Krpan.Cranes
                         new { KrpanCranesId = 13, KrpanCraneRotatorsId = 7 },
                         new { KrpanCranesId = 13, KrpanCraneRotatorsId = 8 },
                         new { KrpanCranesId = 13, KrpanCraneRotatorsId = 9 },
-                        new { KrpanCranesId = 13, KrpanCraneRotatorsId = 10 },
-                        new { KrpanCranesId = 13, KrpanCraneRotatorsId = 11 }
+                        new { KrpanCranesId = 13, KrpanCraneRotatorsId = 10 }
                     )
                 );
         }

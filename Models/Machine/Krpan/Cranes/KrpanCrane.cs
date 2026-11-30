@@ -36,5 +36,8 @@ namespace CalcAppAPI.Models.Machine.Krpan.Cranes
         public IEnumerable<KrpanCraneShockAbsorber> KrpanCraneShockAbsorbers { get; set; }
         public IEnumerable<KrpanCranePlatform> KrpanCranePlatforms { get; set; }
         public IEnumerable<KrpanCraneLight> KrpanCraneLights { get; set; }
+        public IEnumerable<KrpanCraneHydraulicOil> KrpanCraneHydraulicOils { get; set; }
+        public IEnumerable<KrpanCraneCardanShaft> KrpanCraneCardanShafts { get; set; }
+        public IEnumerable<KrpanCranePump> KrpanCranePumps { get; set; }
     }
 }

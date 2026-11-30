@@ -125,14 +125,6 @@ namespace CalcAppAPI.Application.Queries
                     Price = x.Price
                 }),
 
-                CardanShaft = t.KrpanCardanShaft == null ? null : new KrpanCardanShaftDto
-                {
-                    Id = t.KrpanCardanShaft.Id,
-                    Name = t.KrpanCardanShaft.Name,
-                    Code = t.KrpanCardanShaft.Code,
-                    Price = t.KrpanCardanShaft.Price
-                },
-
                 BBox = t.KrpanBBox == null ? null : new KrpanBBoxDto
                 {
                     Id = t.KrpanBBox.Id,
