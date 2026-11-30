@@ -119,6 +119,7 @@ namespace CalcAppAPI.Data
         public DbSet<KrpanCraneHydraulicOil> KrpanCraneHydraulicOils { get; set; }
         public DbSet<KrpanCraneCardanShaft> KrpanCraneCardanShafts { get; set; }
         public DbSet<KrpanCranePump> KrpanCranePumps { get; set; }
+        public DbSet<KrpanCraneSupportLeg> KrpanCraneSupportLeg { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {

@@ -20,6 +20,7 @@ namespace CalcAppAPI.Data.Extensions.Configure.Krpan
             modelBuilder.ConfigureMultipleKrpanCraneHydraulicOils();
             modelBuilder.ConfigureMultipleKrpanCraneCardanShafts();
             modelBuilder.ConfigureMultipleKrpanCranePumps();
+            modelBuilder.ConfigureMultipleKrpanCraneSupportLegs();
         }
     }
 }

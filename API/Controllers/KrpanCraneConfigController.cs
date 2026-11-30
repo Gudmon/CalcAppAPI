@@ -142,5 +142,15 @@ namespace CalcAppAPI.API.Controllers
 
             return Ok(pumps);
         }
+
+        [HttpGet("cranes/{id}/supportlegs")]
+        public async Task<ActionResult<IEnumerable<KrpanCraneSupportLeg>>> GetKrpanSupportLegs(int id)
+        {
+            var supportLegs = await _dbContext.KrpanCraneSupportLeg
+                .Where(p => p.KrpanCranes.Any(c => c.Id == id))
+                .ToListAsync();
+
+            return Ok(supportLegs);
+        }
     }
 }

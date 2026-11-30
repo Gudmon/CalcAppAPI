@@ -16,6 +16,7 @@ namespace CalcAppAPI.Data.Extensions.Connect.Krpan.Cranes
             modelBuilder.ConnectKrpanCranesWithHydraulicOils();
             modelBuilder.ConnectKrpanCranesWithCardanShafts();
             modelBuilder.ConnectKrpanCranesWithPumps();
+            modelBuilder.ConnectKrpanCranesWithSupportLegs();
         }
     }
 }

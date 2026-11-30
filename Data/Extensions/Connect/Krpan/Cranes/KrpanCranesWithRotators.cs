@@ -32,7 +32,6 @@ namespace CalcAppAPI.Data.Extensions.Connect.Krpan.Cranes
 
                         //KRPAN GD 8,6 K (GP 11/13/15 D)
                         new { KrpanCranesId = 4, KrpanCraneRotatorsId = 12 },
-                        new { KrpanCranesId = 4, KrpanCraneRotatorsId = 6 },
                         new { KrpanCranesId = 4, KrpanCraneRotatorsId = 7 },
                         new { KrpanCranesId = 4, KrpanCraneRotatorsId = 8 },
                         new { KrpanCranesId = 4, KrpanCraneRotatorsId = 9 },
