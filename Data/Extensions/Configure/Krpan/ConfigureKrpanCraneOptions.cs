@@ -16,6 +16,7 @@ namespace CalcAppAPI.Data.Extensions.Configure.Krpan
             modelBuilder.ConfigureMultipleKrpanGrapples();
             modelBuilder.ConfigureMultipleKrpanCraneShockAbsorbers();
             modelBuilder.ConfigureMultipleKrpanCranePlatforms();
+            modelBuilder.ConfigureMultipleKrpanCraneLights();
         }
     }
 }

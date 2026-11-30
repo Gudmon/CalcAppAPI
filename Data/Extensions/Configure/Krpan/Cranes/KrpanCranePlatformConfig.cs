@@ -16,7 +16,7 @@ namespace CalcAppAPI.Data.Extensions.Configure.Krpan.Cranes
                     Description = "",
                     Price = "578,00"
                 },
-                new KrpanCraneShockAbsorber
+                new KrpanCranePlatform
                 {
                     Id = 2,
                     Name = "Állóplatform két létrával",
@@ -32,7 +32,7 @@ namespace CalcAppAPI.Data.Extensions.Configure.Krpan.Cranes
                     Description = "",
                     Price = "0"
                 },
-                new KrpanCraneShockAbsorber
+                new KrpanCranePlatform
                 {
                     Id = 4,
                     Name = "Állóplatform két létrával",
@@ -40,7 +40,7 @@ namespace CalcAppAPI.Data.Extensions.Configure.Krpan.Cranes
                     Description = "",
                     Price = "220,83"
                 },
-                new KrpanCraneShockAbsorber
+                new KrpanCranePlatform
                 {
                     Id = 5,
                     Name = "Állóplatform nélkül",

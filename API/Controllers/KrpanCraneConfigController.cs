@@ -102,5 +102,15 @@ namespace CalcAppAPI.API.Controllers
 
             return Ok(platforms);
         }
+
+        [HttpGet("cranes/{id}/lights")]
+        public async Task<ActionResult<IEnumerable<KrpanCraneLight>>> GetKrpanLights(int id)
+        {
+            var lights = await _dbContext.KrpanCraneLights
+                .Where(l => l.KrpanCranes.Any(c => c.Id == id))
+                .ToListAsync();
+
+            return Ok(lights);
+        }
     }
 }
