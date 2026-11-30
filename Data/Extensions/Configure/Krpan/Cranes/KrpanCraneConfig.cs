@@ -29,7 +29,9 @@ namespace CalcAppAPI.Data.Extensions.Configure.Krpan.Cranes
                     TelescopicStages = "1",
                     KrpanCraneSlewingDriveId = 1,
                     KrpanCraneControlLeverProtectionId = 1,
-                    KrpanCraneTractorHydraulicsId = 1
+                    KrpanCraneTractorHydraulicsId = 1,
+                    KrpanCraneOilTankId = null,
+                    KrpanCraneOilCoolerId = null
                 },
                 new KrpanCrane
                 {
@@ -52,7 +54,9 @@ namespace CalcAppAPI.Data.Extensions.Configure.Krpan.Cranes
                     TelescopicStages = "1",
                     KrpanCraneSlewingDriveId = 1,
                     KrpanCraneControlLeverProtectionId = 1,
-                    KrpanCraneTractorHydraulicsId = 1
+                    KrpanCraneTractorHydraulicsId = 1,
+                    KrpanCraneOilTankId = 1,
+                    KrpanCraneOilCoolerId = 1
                 },
                 new KrpanCrane
                 {
@@ -75,7 +79,9 @@ namespace CalcAppAPI.Data.Extensions.Configure.Krpan.Cranes
                     TelescopicStages = "1",
                     KrpanCraneSlewingDriveId = 1,
                     KrpanCraneControlLeverProtectionId = 1,
-                    KrpanCraneTractorHydraulicsId = 1
+                    KrpanCraneTractorHydraulicsId = 1,
+                    KrpanCraneOilTankId = null,
+                    KrpanCraneOilCoolerId = null
                 },
                 new KrpanCrane
                 {
@@ -98,7 +104,9 @@ namespace CalcAppAPI.Data.Extensions.Configure.Krpan.Cranes
                     TelescopicStages = "2",
                     KrpanCraneSlewingDriveId = 1,
                     KrpanCraneControlLeverProtectionId = 1,
-                    KrpanCraneTractorHydraulicsId = 1
+                    KrpanCraneTractorHydraulicsId = 1,
+                    KrpanCraneOilTankId = 1,
+                    KrpanCraneOilCoolerId = 1
                 },
                 new KrpanCrane
                 {
@@ -121,7 +129,9 @@ namespace CalcAppAPI.Data.Extensions.Configure.Krpan.Cranes
                     TelescopicStages = "1",
                     KrpanCraneSlewingDriveId = 1,
                     KrpanCraneControlLeverProtectionId = 1,
-                    KrpanCraneTractorHydraulicsId = 1
+                    KrpanCraneTractorHydraulicsId = 1,
+                    KrpanCraneOilTankId = 1,
+                    KrpanCraneOilCoolerId = 1
                 },
                 new KrpanCrane
                 {
@@ -144,7 +154,9 @@ namespace CalcAppAPI.Data.Extensions.Configure.Krpan.Cranes
                     TelescopicStages = "2",
                     KrpanCraneSlewingDriveId = 1,
                     KrpanCraneControlLeverProtectionId = 1,
-                    KrpanCraneTractorHydraulicsId = 1
+                    KrpanCraneTractorHydraulicsId = 1,
+                    KrpanCraneOilTankId = 1,
+                    KrpanCraneOilCoolerId = 1
                 },
                 new KrpanCrane
                 {
@@ -167,7 +179,9 @@ namespace CalcAppAPI.Data.Extensions.Configure.Krpan.Cranes
                     TelescopicStages = "",
                     KrpanCraneSlewingDriveId = 1,
                     KrpanCraneControlLeverProtectionId = 1,
-                    KrpanCraneTractorHydraulicsId = 1
+                    KrpanCraneTractorHydraulicsId = 1,
+                    KrpanCraneOilTankId = null,
+                    KrpanCraneOilCoolerId = null
                 },
                 new KrpanCrane
                 {
@@ -190,7 +204,9 @@ namespace CalcAppAPI.Data.Extensions.Configure.Krpan.Cranes
                     TelescopicStages = "",
                     KrpanCraneSlewingDriveId = 1,
                     KrpanCraneControlLeverProtectionId = 1,
-                    KrpanCraneTractorHydraulicsId = 1
+                    KrpanCraneTractorHydraulicsId = 1,
+                    KrpanCraneOilTankId = null,
+                    KrpanCraneOilCoolerId = null
                 },
                 new KrpanCrane
                 {
@@ -213,7 +229,9 @@ namespace CalcAppAPI.Data.Extensions.Configure.Krpan.Cranes
                     TelescopicStages = "1",
                     KrpanCraneSlewingDriveId = 1,
                     KrpanCraneControlLeverProtectionId = 1,
-                    KrpanCraneTractorHydraulicsId = 1
+                    KrpanCraneTractorHydraulicsId = 1,
+                    KrpanCraneOilTankId = null,
+                    KrpanCraneOilCoolerId = 2
                 },
                 new KrpanCrane
                 {
@@ -236,7 +254,9 @@ namespace CalcAppAPI.Data.Extensions.Configure.Krpan.Cranes
                     TelescopicStages = "1",
                     KrpanCraneSlewingDriveId = 1,
                     KrpanCraneControlLeverProtectionId = 1,
-                    KrpanCraneTractorHydraulicsId = 1
+                    KrpanCraneTractorHydraulicsId = 1,
+                    KrpanCraneOilTankId = null,
+                    KrpanCraneOilCoolerId = 2
                 },
                 new KrpanCrane
                 {
@@ -259,7 +279,9 @@ namespace CalcAppAPI.Data.Extensions.Configure.Krpan.Cranes
                     TelescopicStages = "1",
                     KrpanCraneSlewingDriveId = 1,
                     KrpanCraneControlLeverProtectionId = 1,
-                    KrpanCraneTractorHydraulicsId = 1
+                    KrpanCraneTractorHydraulicsId = 1,
+                    KrpanCraneOilTankId = null,
+                    KrpanCraneOilCoolerId = 2
                 },
                 new KrpanCrane
                 {
@@ -282,7 +304,9 @@ namespace CalcAppAPI.Data.Extensions.Configure.Krpan.Cranes
                     TelescopicStages = "1",
                     KrpanCraneSlewingDriveId = 1,
                     KrpanCraneControlLeverProtectionId = 1,
-                    KrpanCraneTractorHydraulicsId = 1
+                    KrpanCraneTractorHydraulicsId = 1,
+                    KrpanCraneOilTankId = null,
+                    KrpanCraneOilCoolerId = 2
                 },
 
                 new KrpanCrane
@@ -306,7 +330,9 @@ namespace CalcAppAPI.Data.Extensions.Configure.Krpan.Cranes
                     TelescopicStages = "1",
                     KrpanCraneSlewingDriveId = 1,
                     KrpanCraneControlLeverProtectionId = 1,
-                    KrpanCraneTractorHydraulicsId = 1
+                    KrpanCraneTractorHydraulicsId = 1,
+                    KrpanCraneOilTankId = 1,
+                    KrpanCraneOilCoolerId = 1
                 }
                 );
         }

@@ -146,11 +146,43 @@ namespace CalcAppAPI.API.Controllers
         [HttpGet("cranes/{id}/supportlegs")]
         public async Task<ActionResult<IEnumerable<KrpanCraneSupportLeg>>> GetKrpanSupportLegs(int id)
         {
-            var supportLegs = await _dbContext.KrpanCraneSupportLeg
+            var supportLegs = await _dbContext.KrpanCraneSupportLegs
                 .Where(p => p.KrpanCranes.Any(c => c.Id == id))
                 .ToListAsync();
 
             return Ok(supportLegs);
+        }
+
+        [HttpGet("cranes/{id}/joysticks")]
+        public async Task<ActionResult<IEnumerable<KrpanCraneJoystick>>> GetKrpanJoysticks(int id)
+        {
+            var joysticks = await _dbContext.KrpanCraneJoysticks
+                .Where(j => j.KrpanCranes.Any(c => c.Id == id))
+                .ToListAsync();
+
+            return Ok(joysticks);
+        }
+
+        [HttpGet("cranes/{id}/oiltank")]
+        public async Task<ActionResult<KrpanCraneOilTank>> GetOilTank(int id)
+        {
+            var oilTank = await _dbContext.KrpanCraneOilTanks
+                .Include(o => o.KrpanCranes)
+                .Where(o => o.KrpanCranes.Any(v => v.Id == id))
+                .FirstOrDefaultAsync();
+
+            return Ok(oilTank);
+        }
+
+        [HttpGet("cranes/{id}/oilcooler")]
+        public async Task<ActionResult<KrpanCraneOilCooler>> GetOilCooler(int id)
+        {
+            var oilCooler = await _dbContext.KrpanCraneOilCooler
+                .Include(o => o.KrpanCranes)
+                .Where(o => o.KrpanCranes.Any(v => v.Id == id))
+                .FirstOrDefaultAsync();
+
+            return Ok(oilCooler);
         }
     }
 }

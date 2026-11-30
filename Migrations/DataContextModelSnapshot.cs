@@ -905,6 +905,60 @@ namespace CalcAppAPI.Migrations
                         });
                 });
 
+            modelBuilder.Entity("CalcAppAPI.Models.Machine.Configurations.Krpan.Cranes.KrpanCraneJoystick", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Code")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Description")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Price")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("KrpanCraneJoysticks");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Code = "",
+                            Description = "",
+                            Name = "Rádiós távirányító előkészítés",
+                            Price = "418,33"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Code = "",
+                            Description = "proporcionális funkcióval (8 csatorna), csak elektromos vezérléssel",
+                            Name = "Rádiós távirányító HBC Spectrum 1",
+                            Price = "2988,91"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Code = "",
+                            Description = "csak LX6 szelepek választása esetén",
+                            Name = "Rádiós távirányító HBC Spectrum 1 - joystickok nélkül",
+                            Price = "1870,48"
+                        });
+                });
+
             modelBuilder.Entity("CalcAppAPI.Models.Machine.Configurations.Krpan.Cranes.KrpanCraneLight", b =>
                 {
                     b.Property<int>("Id")
@@ -948,6 +1002,90 @@ namespace CalcAppAPI.Migrations
                             Description = "",
                             Name = "4x LED munkalámpa",
                             Price = "520,00"
+                        });
+                });
+
+            modelBuilder.Entity("CalcAppAPI.Models.Machine.Configurations.Krpan.Cranes.KrpanCraneOilCooler", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Code")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Description")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Price")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("KrpanCraneOilCooler");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Code = "",
+                            Description = "",
+                            Name = "Olajhűtő",
+                            Price = "0"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Code = "",
+                            Description = "",
+                            Name = "Olajhűtő",
+                            Price = "694,17"
+                        });
+                });
+
+            modelBuilder.Entity("CalcAppAPI.Models.Machine.Configurations.Krpan.Cranes.KrpanCraneOilTank", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Code")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Description")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Price")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("KrpanCraneOilTanks");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Code = "",
+                            Description = "",
+                            Name = "100 l-es olajtartály",
+                            Price = "0"
                         });
                 });
 
@@ -1398,7 +1536,7 @@ namespace CalcAppAPI.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("KrpanCraneSupportLeg");
+                    b.ToTable("KrpanCraneSupportLegs");
 
                     b.HasData(
                         new
@@ -8660,6 +8798,12 @@ namespace CalcAppAPI.Migrations
                     b.Property<int?>("KrpanCraneControlLeverProtectionId")
                         .HasColumnType("int");
 
+                    b.Property<int?>("KrpanCraneOilCoolerId")
+                        .HasColumnType("int");
+
+                    b.Property<int?>("KrpanCraneOilTankId")
+                        .HasColumnType("int");
+
                     b.Property<int?>("KrpanCraneSlewingDriveId")
                         .HasColumnType("int");
 
@@ -8726,6 +8870,10 @@ namespace CalcAppAPI.Migrations
 
                     b.HasIndex("KrpanCraneControlLeverProtectionId");
 
+                    b.HasIndex("KrpanCraneOilCoolerId");
+
+                    b.HasIndex("KrpanCraneOilTankId");
+
                     b.HasIndex("KrpanCraneSlewingDriveId");
 
                     b.HasIndex("KrpanCraneTractorHydraulicsId");
@@ -8762,6 +8910,8 @@ namespace CalcAppAPI.Migrations
                             BrutLiftingTorque = "80",
                             Description = "",
                             KrpanCraneControlLeverProtectionId = 1,
+                            KrpanCraneOilCoolerId = 1,
+                            KrpanCraneOilTankId = 1,
                             KrpanCraneSlewingDriveId = 1,
                             KrpanCraneTractorHydraulicsId = 1,
                             LiftCapacityAtFourMeters = "1860",
@@ -8808,6 +8958,8 @@ namespace CalcAppAPI.Migrations
                             BrutLiftingTorque = "82",
                             Description = "",
                             KrpanCraneControlLeverProtectionId = 1,
+                            KrpanCraneOilCoolerId = 1,
+                            KrpanCraneOilTankId = 1,
                             KrpanCraneSlewingDriveId = 1,
                             KrpanCraneTractorHydraulicsId = 1,
                             LiftCapacityAtFourMeters = "1670",
@@ -8831,6 +8983,8 @@ namespace CalcAppAPI.Migrations
                             BrutLiftingTorque = "82",
                             Description = "",
                             KrpanCraneControlLeverProtectionId = 1,
+                            KrpanCraneOilCoolerId = 1,
+                            KrpanCraneOilTankId = 1,
                             KrpanCraneSlewingDriveId = 1,
                             KrpanCraneTractorHydraulicsId = 1,
                             LiftCapacityAtFourMeters = "1460",
@@ -8854,6 +9008,8 @@ namespace CalcAppAPI.Migrations
                             BrutLiftingTorque = "84",
                             Description = "",
                             KrpanCraneControlLeverProtectionId = 1,
+                            KrpanCraneOilCoolerId = 1,
+                            KrpanCraneOilTankId = 1,
                             KrpanCraneSlewingDriveId = 1,
                             KrpanCraneTractorHydraulicsId = 1,
                             LiftCapacityAtFourMeters = "1427",
@@ -8923,6 +9079,7 @@ namespace CalcAppAPI.Migrations
                             BrutLiftingTorque = "50",
                             Description = "",
                             KrpanCraneControlLeverProtectionId = 1,
+                            KrpanCraneOilCoolerId = 2,
                             KrpanCraneSlewingDriveId = 1,
                             KrpanCraneTractorHydraulicsId = 1,
                             LiftCapacityAtFourMeters = "1020",
@@ -8946,6 +9103,7 @@ namespace CalcAppAPI.Migrations
                             BrutLiftingTorque = "50",
                             Description = "",
                             KrpanCraneControlLeverProtectionId = 1,
+                            KrpanCraneOilCoolerId = 2,
                             KrpanCraneSlewingDriveId = 1,
                             KrpanCraneTractorHydraulicsId = 1,
                             LiftCapacityAtFourMeters = "1020",
@@ -8969,6 +9127,7 @@ namespace CalcAppAPI.Migrations
                             BrutLiftingTorque = "49",
                             Description = "",
                             KrpanCraneControlLeverProtectionId = 1,
+                            KrpanCraneOilCoolerId = 2,
                             KrpanCraneSlewingDriveId = 1,
                             KrpanCraneTractorHydraulicsId = 1,
                             LiftCapacityAtFourMeters = "1020",
@@ -8992,6 +9151,7 @@ namespace CalcAppAPI.Migrations
                             BrutLiftingTorque = "49",
                             Description = "",
                             KrpanCraneControlLeverProtectionId = 1,
+                            KrpanCraneOilCoolerId = 2,
                             KrpanCraneSlewingDriveId = 1,
                             KrpanCraneTractorHydraulicsId = 1,
                             LiftCapacityAtFourMeters = "1020",
@@ -9015,6 +9175,8 @@ namespace CalcAppAPI.Migrations
                             BrutLiftingTorque = "80",
                             Description = "",
                             KrpanCraneControlLeverProtectionId = 1,
+                            KrpanCraneOilCoolerId = 1,
+                            KrpanCraneOilTankId = 1,
                             KrpanCraneSlewingDriveId = 1,
                             KrpanCraneTractorHydraulicsId = 1,
                             LiftCapacityAtFourMeters = "1860",
@@ -14366,6 +14528,158 @@ namespace CalcAppAPI.Migrations
                         new
                         {
                             KrpanCraneHydraulicOilsId = 5,
+                            KrpanCranesId = 13
+                        });
+                });
+
+            modelBuilder.Entity("KrpanCraneKrpanCraneJoystick", b =>
+                {
+                    b.Property<int>("KrpanCraneJoysticksId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("KrpanCranesId")
+                        .HasColumnType("int");
+
+                    b.HasKey("KrpanCraneJoysticksId", "KrpanCranesId");
+
+                    b.HasIndex("KrpanCranesId");
+
+                    b.ToTable("KrpanCraneKrpanCraneJoysticks", (string)null);
+
+                    b.HasData(
+                        new
+                        {
+                            KrpanCraneJoysticksId = 1,
+                            KrpanCranesId = 2
+                        },
+                        new
+                        {
+                            KrpanCraneJoysticksId = 2,
+                            KrpanCranesId = 2
+                        },
+                        new
+                        {
+                            KrpanCraneJoysticksId = 3,
+                            KrpanCranesId = 2
+                        },
+                        new
+                        {
+                            KrpanCraneJoysticksId = 1,
+                            KrpanCranesId = 4
+                        },
+                        new
+                        {
+                            KrpanCraneJoysticksId = 2,
+                            KrpanCranesId = 4
+                        },
+                        new
+                        {
+                            KrpanCraneJoysticksId = 3,
+                            KrpanCranesId = 4
+                        },
+                        new
+                        {
+                            KrpanCraneJoysticksId = 1,
+                            KrpanCranesId = 5
+                        },
+                        new
+                        {
+                            KrpanCraneJoysticksId = 2,
+                            KrpanCranesId = 5
+                        },
+                        new
+                        {
+                            KrpanCraneJoysticksId = 3,
+                            KrpanCranesId = 5
+                        },
+                        new
+                        {
+                            KrpanCraneJoysticksId = 1,
+                            KrpanCranesId = 6
+                        },
+                        new
+                        {
+                            KrpanCraneJoysticksId = 2,
+                            KrpanCranesId = 6
+                        },
+                        new
+                        {
+                            KrpanCraneJoysticksId = 3,
+                            KrpanCranesId = 6
+                        },
+                        new
+                        {
+                            KrpanCraneJoysticksId = 1,
+                            KrpanCranesId = 9
+                        },
+                        new
+                        {
+                            KrpanCraneJoysticksId = 2,
+                            KrpanCranesId = 9
+                        },
+                        new
+                        {
+                            KrpanCraneJoysticksId = 3,
+                            KrpanCranesId = 9
+                        },
+                        new
+                        {
+                            KrpanCraneJoysticksId = 1,
+                            KrpanCranesId = 10
+                        },
+                        new
+                        {
+                            KrpanCraneJoysticksId = 2,
+                            KrpanCranesId = 10
+                        },
+                        new
+                        {
+                            KrpanCraneJoysticksId = 3,
+                            KrpanCranesId = 10
+                        },
+                        new
+                        {
+                            KrpanCraneJoysticksId = 1,
+                            KrpanCranesId = 11
+                        },
+                        new
+                        {
+                            KrpanCraneJoysticksId = 2,
+                            KrpanCranesId = 11
+                        },
+                        new
+                        {
+                            KrpanCraneJoysticksId = 3,
+                            KrpanCranesId = 11
+                        },
+                        new
+                        {
+                            KrpanCraneJoysticksId = 1,
+                            KrpanCranesId = 12
+                        },
+                        new
+                        {
+                            KrpanCraneJoysticksId = 2,
+                            KrpanCranesId = 12
+                        },
+                        new
+                        {
+                            KrpanCraneJoysticksId = 3,
+                            KrpanCranesId = 12
+                        },
+                        new
+                        {
+                            KrpanCraneJoysticksId = 1,
+                            KrpanCranesId = 13
+                        },
+                        new
+                        {
+                            KrpanCraneJoysticksId = 2,
+                            KrpanCranesId = 13
+                        },
+                        new
+                        {
+                            KrpanCraneJoysticksId = 3,
                             KrpanCranesId = 13
                         });
                 });
@@ -20033,6 +20347,14 @@ namespace CalcAppAPI.Migrations
                         .WithMany("KrpanCranes")
                         .HasForeignKey("KrpanCraneControlLeverProtectionId");
 
+                    b.HasOne("CalcAppAPI.Models.Machine.Configurations.Krpan.Cranes.KrpanCraneOilCooler", "KrpanCraneOilCooler")
+                        .WithMany("KrpanCranes")
+                        .HasForeignKey("KrpanCraneOilCoolerId");
+
+                    b.HasOne("CalcAppAPI.Models.Machine.Configurations.Krpan.Cranes.KrpanCraneOilTank", "KrpanCraneOilTank")
+                        .WithMany("KrpanCranes")
+                        .HasForeignKey("KrpanCraneOilTankId");
+
                     b.HasOne("CalcAppAPI.Models.Machine.Configurations.Krpan.Cranes.KrpanCraneSlewingDrive", "KrpanCraneSlewingDrive")
                         .WithMany("KrpanCranes")
                         .HasForeignKey("KrpanCraneSlewingDriveId");
@@ -20042,6 +20364,10 @@ namespace CalcAppAPI.Migrations
                         .HasForeignKey("KrpanCraneTractorHydraulicsId");
 
                     b.Navigation("KrpanCraneControlLeverProtection");
+
+                    b.Navigation("KrpanCraneOilCooler");
+
+                    b.Navigation("KrpanCraneOilTank");
 
                     b.Navigation("KrpanCraneSlewingDrive");
 
@@ -20423,6 +20749,21 @@ namespace CalcAppAPI.Migrations
                         .IsRequired();
                 });
 
+            modelBuilder.Entity("KrpanCraneKrpanCraneJoystick", b =>
+                {
+                    b.HasOne("CalcAppAPI.Models.Machine.Configurations.Krpan.Cranes.KrpanCraneJoystick", null)
+                        .WithMany()
+                        .HasForeignKey("KrpanCraneJoysticksId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("CalcAppAPI.Models.Machine.Krpan.Cranes.KrpanCrane", null)
+                        .WithMany()
+                        .HasForeignKey("KrpanCranesId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+                });
+
             modelBuilder.Entity("KrpanCraneKrpanCraneLight", b =>
                 {
                     b.HasOne("CalcAppAPI.Models.Machine.Configurations.Krpan.Cranes.KrpanCraneLight", null)
@@ -20791,6 +21132,16 @@ namespace CalcAppAPI.Migrations
                 });
 
             modelBuilder.Entity("CalcAppAPI.Models.Machine.Configurations.Krpan.Cranes.KrpanCraneControlLeverProtection", b =>
+                {
+                    b.Navigation("KrpanCranes");
+                });
+
+            modelBuilder.Entity("CalcAppAPI.Models.Machine.Configurations.Krpan.Cranes.KrpanCraneOilCooler", b =>
+                {
+                    b.Navigation("KrpanCranes");
+                });
+
+            modelBuilder.Entity("CalcAppAPI.Models.Machine.Configurations.Krpan.Cranes.KrpanCraneOilTank", b =>
                 {
                     b.Navigation("KrpanCranes");
                 });
